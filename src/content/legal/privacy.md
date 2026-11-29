@@ -32,6 +32,14 @@ Outside of insurance coordination you've authorized, we do not share your inform
 
 We retain job records, including contact details, scope-of-work documentation, and insurance correspondence, for a minimum of five years. This is consistent with standard contractor recordkeeping practices in Utah and supports warranty claims or insurance audits that may arise after a project closes. If you'd like your information removed and there is no active legal or insurance obligation requiring us to keep it, contact us and we will honor that request.
 
+## Text Messaging and Mobile Information
+
+Home Pride Restoration and Cleaning sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Home Pride Restoration and Cleaning. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (801) 995-2437. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Home Pride Restoration and Cleaning collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
+
 ## Your Rights as a Visitor
 
 If you are a California resident, the California Consumer Privacy Act (CCPA) gives you the right to know what personal information we hold about you, request its deletion, and opt out of any sale of that data (we don't sell it, but the right exists). Residents of other states may have similar rights under emerging state privacy laws. To exercise any of these rights, email us at homepriderestorationut@gmail.com or call (801) 995-2437. We'll respond within 30 days.

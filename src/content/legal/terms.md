@@ -40,6 +40,19 @@ We are experienced working alongside most major property insurance carriers and 
 
 Home Pride Restoration and Cleaning holds the licenses and certifications required to operate as a restoration contractor under Utah state regulations. Our liability is limited to the work described in the signed Work Authorization Form. We are not responsible for pre-existing conditions, damage caused by delayed reporting of a loss, or issues that fall outside the agreed scope. Any changes to scope during a project must be documented in a written supplement before that additional work begins.
 
+## SMS / Text Messaging Terms
+
+Home Pride Restoration and Cleaning runs the Home Pride Restoration customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** Home Pride Restoration customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (801) 995-2437 or email homepriderestorationut@gmail.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a concern arises about our work or billing, please contact us directly at homepriderestorationut@gmail.com or (801) 995-2437 so we can work toward a resolution. If a dispute cannot be resolved informally, it will be subject to the laws of the State of Utah, with venue in Utah County.
