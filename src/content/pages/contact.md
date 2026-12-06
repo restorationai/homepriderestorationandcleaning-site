@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact Home Pride Restoration | 24/7 Restoration in Saratoga Springs"
-h1: "Contact Home Pride Restoration"
+h1: "Contact Home Pride Restoration - 24/7 Emergency Water & Fire Damage Restoration, Mold Remediation"
 meta_description: "Call (801) 995-2437 for 24/7 emergency restoration in Saratoga Springs and surrounding areas. Free estimates. Direct insurance billing."
 primary_keyword: "home pride restoration and cleaning contact"
 secondary_keywords: ["restoration company contact", "24/7 restoration phone", "emergency restoration near me"]
