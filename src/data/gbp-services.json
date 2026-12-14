@@ -7,7 +7,8 @@
     "Water Heater Leak Cleanup"
   ],
   "basement-flooding-cleanup": [
-    "Basement Flood Cleanup"
+    "Basement Flood Cleanup",
+    "Flooded Basement Cleanup"
   ],
   "biohazard-cleanup": [
     "Biohazard & Trauma Cleanup"
@@ -38,6 +39,7 @@
     "24/7 Emergency Water Cleanup",
     "24/7 Emergency Water Extraction",
     "Bathtub Overflow Cleanup",
+    "Flood Water Removal",
     "Plumbing Leak Water Damage Cleanup",
     "Sink Overflow Cleanup",
     "Standing Water Removal",
@@ -49,6 +51,9 @@
     "Fire & Smoke Damage Cleanup",
     "Fire & Smoke Restoration",
     "Fire Damage Cleanup"
+  ],
+  "flood-damage-restoration": [
+    "Emergency Flood Restoration"
   ],
   "frozen-pipe-restoration": [
     "Frozen Pipe Burst Cleanup",
