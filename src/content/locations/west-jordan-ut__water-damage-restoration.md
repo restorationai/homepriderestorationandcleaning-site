@@ -1,0 +1,24 @@
+---
+archetype: "service-area-service"
+title: "24/7 Emergency Water Damage Restoration in West Jordan, UT | Home Pride Restoration"
+h1: "24/7 Emergency Water Damage Restoration in West Jordan"
+meta_description: "24/7 emergency water damage restoration in West Jordan, UT. IICRC-certified, insurance billing accepted. Call (801) 995-2437."
+primary_keyword: "water damage restoration west jordan"
+secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
+search_intent: "local_emergency"
+priority: 7.0
+plan_hash: "78430824960a4ee4"
+generated_at: "2026-12-15T20:18:42.304090+00:00"
+manual_override: false
+internal_links: ["/services/water-damage-restoration/", "/service-areas/west-jordan-ut/", "/service-areas/west-jordan-ut/mold-remediation/", "/service-areas/west-jordan-ut/junk-debris-removal/", "/service-areas/alpine-ut/water-damage-restoration/", "/service-areas/american-fork-ut/water-damage-restoration/", "/contact/"]
+breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "West Jordan", "url": "/service-areas/west-jordan-ut/"}, {"name": "Water Damage Restoration"}]
+faq: []
+area_slug: "west-jordan-ut"
+service_slug: "water-damage-restoration"
+city: "West Jordan"
+state: "UT"
+service_display: "Water Damage Restoration"
+---
+<!-- Page body not yet generated. Run `build_site.py render --slug homepriderestorationandcleaning` to populate. The frontmatter above is the source-of-truth metadata from the plan. -->
+
+Placeholder content for 24/7 Emergency Water Damage Restoration in West Jordan.
