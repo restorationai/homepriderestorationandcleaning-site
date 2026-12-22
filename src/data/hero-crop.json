@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "fe97363f1b974b502bec37f70810b7e9d3837ac5f5d1c7a2baf12f6661c6a198",
+  "subject": "technician with a moisture meter at the wall",
+  "box": [
+    0.2677,
+    0.11,
+    0.7323,
+    0.78
+  ],
+  "fits": true,
+  "whole": false,
+  "aspect": 1.35,
+  "rect": [
+    232,
+    0,
+    1268,
+    768
+  ],
+  "keep_top": 0.8
+}
